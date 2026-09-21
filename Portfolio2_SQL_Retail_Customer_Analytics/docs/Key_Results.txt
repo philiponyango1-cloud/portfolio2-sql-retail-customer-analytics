@@ -1,0 +1,15 @@
+KEY VERIFIED RESULTS
+
+Total Revenue (non-cancelled): KES 172,758,421.00
+Total Valid Orders: 2,875
+Average Order Value: KES 60,089.89
+Top Category: Electronics — KES 73,512,695.00
+Top Region: Western — KES 60,540,971.50
+Top Sales Channel: Online — KES 60,502,839.50
+Top Customer: Beatrice Cheruiyot — KES 1,029,200.00
+Top Salesperson: Mercy Onyango — KES 30,797,293.00
+Online Estimated Profit: KES 17,846,859.50
+Online Estimated Profit Margin: 29.50%
+Top Payment Method (Paid): M-Pesa — KES 63,222,277.50 across 1,072 payments
+Top Category Profit: Electronics — KES 19,792,695.00 estimated profit
+RFM Loyal Customers: 97 customers; KES 46,645,185.50 segment revenue; KES 480,878.20 average customer value

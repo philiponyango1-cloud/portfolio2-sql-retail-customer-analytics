@@ -1,0 +1,12 @@
+-- Load CSV files after creating the tables.
+-- Update the file paths to match your computer.
+-- In pgAdmin, you can also right-click each table > Import/Export Data.
+
+-- Example psql commands:
+-- \copy stores FROM 'C:/path/stores.csv' CSV HEADER;
+-- \copy customers FROM 'C:/path/customers.csv' CSV HEADER;
+-- \copy products FROM 'C:/path/products.csv' CSV HEADER;
+-- \copy sales_staff FROM 'C:/path/sales_staff.csv' CSV HEADER;
+-- \copy orders FROM 'C:/path/orders.csv' CSV HEADER;
+-- \copy order_items FROM 'C:/path/order_items.csv' CSV HEADER;
+-- \copy payments FROM 'C:/path/payments.csv' CSV HEADER;

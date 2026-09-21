@@ -1,0 +1,101 @@
+﻿product_id,product_name,category,unit_cost_kes,unit_price_kes,source_type,opening_stock
+P001,Desktop Computer,Electronics,85000,115000,Local,162
+P002,Laptop Pro 14,Electronics,70000,98000,Imported,188
+P003,Business Laptop 15,Electronics,62000,88000,Local,234
+P004,Smartphone X,Electronics,34000,52000,Local,194
+P005,Tablet 10,Electronics,24000,36000,Imported,219
+P006,Projector HD,Electronics,42000,60000,Imported,77
+P007,Laser Printer,Electronics,28000,41000,Local,240
+P008,Wireless Router,Electronics,6500,9800,Imported,224
+P009,Monitor 24-inch,Electronics,19000,28000,Imported,112
+P010,UPS 1200VA,Electronics,8500,12500,Local,201
+P011,External SSD 1TB,Electronics,11000,16500,Imported,103
+P012,Keyboard & Mouse Set,Electronics,2500,4200,Local,126
+P013,Webcam HD,Electronics,3500,5600,Local,102
+P014,USB-C Dock,Electronics,8500,13500,Local,216
+P015,Headset Pro,Electronics,4200,6800,Local,124
+P016,Portable Speaker,Electronics,4800,7500,Local,196
+P017,Power Bank 20K,Electronics,3900,6200,Imported,169
+P018,Smartwatch,Electronics,9500,14500,Imported,209
+P019,Scanner,Electronics,18000,27000,Imported,112
+P020,Network Switch,Electronics,7200,11000,Imported,58
+P021,Office Sofa 3-Seater,Furniture,32000,48000,Local,224
+P022,Meeting Table,Furniture,25000,38000,Local,204
+P023,Executive Desk,Furniture,21000,32000,Imported,87
+P024,Ergonomic Chair,Furniture,12000,18500,Local,149
+P025,Reception Desk,Furniture,28000,42000,Local,227
+P026,Filing Cabinet,Furniture,8500,13500,Imported,104
+P027,Bookshelf,Furniture,7000,11000,Local,72
+P028,Visitor Chair,Furniture,4500,7200,Imported,232
+P029,Training Table,Furniture,9000,14500,Local,208
+P030,Conference Chair,Furniture,7500,11500,Local,126
+P031,Workstation Desk,Furniture,15000,23500,Local,93
+P032,Coffee Table,Furniture,6500,9800,Local,159
+P033,Office Bench,Furniture,8000,12500,Local,237
+P034,Storage Cabinet,Furniture,11000,17000,Imported,21
+P035,Standing Desk,Furniture,22000,33500,Local,105
+P036,Boardroom Table,Furniture,35000,52000,Local,100
+P037,Reception Sofa 2-Seater,Furniture,25000,38000,Local,211
+P038,Drawer Unit,Furniture,6000,9500,Imported,95
+P039,Office Stool,Furniture,3800,6200,Imported,28
+P040,Partition Panel,Furniture,5000,8200,Local,158
+P041,Photocopier,Office Equipment,85000,125000,Local,48
+P042,Paper Shredder,Office Equipment,9500,14500,Imported,139
+P043,Laminator,Office Equipment,7200,11500,Local,87
+P044,Binding Machine,Office Equipment,5800,9200,Imported,61
+P045,Label Printer,Office Equipment,6500,10500,Local,115
+P046,POS Terminal,Office Equipment,18000,28000,Local,96
+P047,Barcode Scanner,Office Equipment,4500,7200,Imported,243
+P048,Cash Drawer,Office Equipment,5200,8500,Imported,237
+P049,Receipt Printer,Office Equipment,7800,12000,Local,108
+P050,Digital Scale,Office Equipment,9000,14500,Imported,101
+P051,Projector Screen,Office Equipment,8000,12500,Imported,161
+P052,Whiteboard,Office Equipment,5500,8800,Local,197
+P053,Document Camera,Office Equipment,14000,22000,Imported,29
+P054,Time Attendance Device,Office Equipment,18000,28500,Imported,160
+P055,Calculator Pro,Office Equipment,2200,3600,Imported,157
+P056,Paper Cutter,Office Equipment,3800,6200,Local,234
+P057,Money Counter,Office Equipment,25000,38000,Local,38
+P058,Safe Box,Office Equipment,32000,48000,Local,55
+P059,Conference Speakerphone,Office Equipment,15000,24000,Imported,173
+P060,Office Fan,Office Equipment,4500,7200,Local,186
+P061,Laptop Bag,Accessories,2200,3800,Imported,23
+P062,USB Flash 64GB,Accessories,900,1600,Local,237
+P063,HDMI Cable,Accessories,650,1200,Imported,192
+P064,Extension Cable,Accessories,850,1500,Imported,67
+P065,Phone Charger,Accessories,1200,2200,Imported,163
+P066,Laptop Stand,Accessories,1800,3200,Local,99
+P067,Mouse Pad,Accessories,350,700,Local,171
+P068,Screen Cleaner Kit,Accessories,450,850,Imported,214
+P069,Cable Organizer,Accessories,300,600,Imported,116
+P070,Notebook Sleeve,Accessories,1500,2700,Imported,171
+P071,Surge Protector,Accessories,1100,1950,Imported,93
+P072,Bluetooth Adapter,Accessories,800,1450,Local,119
+P073,USB Hub,Accessories,1400,2500,Imported,77
+P074,Phone Stand,Accessories,650,1200,Local,207
+P075,Stylus Pen,Accessories,900,1700,Imported,70
+P076,Memory Card 128GB,Accessories,1800,3100,Imported,34
+P077,Ethernet Cable,Accessories,500,950,Imported,239
+P078,Travel Adapter,Accessories,1500,2600,Imported,197
+P079,Cleaning Wipes,Accessories,250,500,Imported,111
+P080,Desk Organizer,Accessories,850,1500,Imported,195
+P081,A4 Paper Ream,Office Supplies,450,700,Local,245
+P082,Blue Pens Pack,Office Supplies,350,600,Local,247
+P083,Stapler,Office Supplies,500,850,Imported,63
+P084,Staples Box,Office Supplies,120,250,Imported,233
+P085,Notebooks Pack,Office Supplies,600,950,Local,246
+P086,Markers Pack,Office Supplies,550,900,Local,160
+P087,Sticky Notes,Office Supplies,180,350,Local,250
+P088,File Folders Pack,Office Supplies,450,750,Local,59
+P089,Envelopes Pack,Office Supplies,400,680,Imported,164
+P090,Printer Toner,Office Supplies,3500,5200,Imported,117
+P091,Ink Cartridge,Office Supplies,2500,3900,Imported,28
+P092,Paper Clips,Office Supplies,100,220,Local,31
+P093,Rubber Bands,Office Supplies,120,250,Local,179
+P094,Highlighters Pack,Office Supplies,480,780,Local,242
+P095,Desk Calendar,Office Supplies,350,600,Imported,154
+P096,Glue Sticks Pack,Office Supplies,300,520,Local,51
+P097,Correction Tape,Office Supplies,180,320,Local,192
+P098,Binder Clips,Office Supplies,220,400,Local,25
+P099,Writing Pads,Office Supplies,280,480,Local,228
+P100,Packaging Tape,Office Supplies,250,450,Local,175

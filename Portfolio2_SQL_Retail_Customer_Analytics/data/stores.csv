@@ -1,0 +1,6 @@
+﻿store_id,store_name,county,region,store_type
+S001,Nairobi CBD Store,Nairobi,Central,Retail
+S002,Mombasa Store,Mombasa,Coast,Retail
+S003,Kisumu Store,Kisumu,Western,Retail
+S004,Nakuru Store,Nakuru,Rift Valley,Retail
+S005,Online & Corporate Hub,Nairobi,Central,Hybrid

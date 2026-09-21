@@ -1,0 +1,16 @@
+SCREENSHOT INDEX
+
+01_tables_created_pgadmin.png - PostgreSQL retail_portfolio database/tables in pgAdmin.
+02_rfm_segment_summary.png - Revenue and customer counts by RFM segment.
+03_rfm_base_analysis.png - Recency, frequency and monetary metrics by customer.
+04_rfm_customer_segmentation.png - RFM scores and segment classification.
+05_profitability_by_category.png - Estimated sales, cost and profit by category.
+06_profitability_by_product.png - Estimated sales, cost and profit by product.
+07_payment_method_performance.png - Paid transaction performance by payment method.
+08_payment_failure_analysis.png - Paid vs non-paid transactions by payment method.
+09_order_status_impact.png - Completed/returned/cancelled/pending order analysis.
+10_return_cancellation_by_channel.png - Operational risk by sales channel.
+11_delivery_customer_satisfaction.png - Delivery days and customer rating by channel.
+12_top3_products_per_category.png - Top three products within each category using RANK/PARTITION BY.
+13_year_over_year_growth.png - Annual sales and YoY growth analysis.
+14_store_performance.png - Store sales, orders and average order value.

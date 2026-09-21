@@ -1,0 +1,21 @@
+﻿staff_id,staff_name,store_id,county,region,role
+STF001,Martin Kariuki,S001,Nairobi,Central,Sales Executive
+STF002,Paul Muli,S002,Mombasa,Coast,Sales Executive
+STF003,Kevin Maina,S003,Kisumu,Western,Account Manager
+STF004,Victor Omondi,S004,Nakuru,Rift Valley,Account Manager
+STF005,James Wanjala,S005,Nairobi,Central,Account Manager
+STF006,Lilian Kamau,S001,Nairobi,Central,Account Manager
+STF007,Alice Kiptoo,S002,Mombasa,Coast,Retail Associate
+STF008,Edwin Odhiambo,S003,Kisumu,Western,Retail Associate
+STF009,Hassan Onyango,S004,Nakuru,Rift Valley,Retail Associate
+STF010,George Mbugua,S005,Nairobi,Central,Retail Associate
+STF011,Martin Abdalla,S001,Nairobi,Central,Account Manager
+STF012,David Munyasi,S002,Mombasa,Coast,Retail Associate
+STF013,Joy Munyasi,S003,Kisumu,Western,Sales Executive
+STF014,Caroline Chebet,S004,Nakuru,Rift Valley,Sales Executive
+STF015,Ruth Onyango,S005,Nairobi,Central,Retail Associate
+STF016,David Kilonzo,S001,Nairobi,Central,Sales Executive
+STF017,Anne Wekesa,S002,Mombasa,Coast,Sales Executive
+STF018,Brian Muriuki,S003,Kisumu,Western,Retail Associate
+STF019,Yvonne Kamau,S004,Nakuru,Rift Valley,Retail Associate
+STF020,Mercy Onyango,S005,Nairobi,Central,Account Manager

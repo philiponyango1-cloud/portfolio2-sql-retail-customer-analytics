@@ -1,0 +1,501 @@
+﻿customer_id,customer_name,email,phone,customer_segment,county,region,signup_date
+C0001,James Njoroge,james.njoroge1@example.com,+254748649022,Individual,Kiambu,Central,2023-01-09
+C0002,Mary Kilonzo,mary.kilonzo2@example.com,+254735380684,Individual,Uasin Gishu,Rift Valley,2023-10-15
+C0003,Joy Cheruiyot,joy.cheruiyot3@example.com,+254731347329,Individual,Kisumu,Western,2025-02-11
+C0004,Dennis Munyasi,dennis.munyasi4@example.com,+254774738495,Individual,Nairobi,Central,2023-02-20
+C0005,Abdi Ouma,abdi.ouma5@example.com,+254737644603,Individual,Nakuru,Rift Valley,2025-06-08
+C0006,Sharon Onyango,sharon.onyango6@example.com,+254726898420,Individual,Kakamega,Western,2023-02-19
+C0007,Brian Maina,brian.maina7@example.com,+254781852666,SME,Kisumu,Western,2024-06-15
+C0008,Lilian Kilonzo,lilian.kilonzo8@example.com,+254723908303,Individual,Uasin Gishu,Rift Valley,2024-01-20
+C0009,Frank Musyoka,frank.musyoka9@example.com,+254746876223,Individual,Uasin Gishu,Rift Valley,2025-03-07
+C0010,Martin Odhiambo,martin.odhiambo10@example.com,+254715973349,SME,Kisii,Western,2024-07-19
+C0011,Michael Wafula,michael.wafula11@example.com,+254775929206,Individual,Uasin Gishu,Rift Valley,2023-06-19
+C0012,Cynthia Wekesa,cynthia.wekesa12@example.com,+254739253082,SME,Kisii,Western,2024-07-26
+C0013,Naomi Munyasi,naomi.munyasi13@example.com,+254773586113,SME,Uasin Gishu,Rift Valley,2023-11-23
+C0014,George Otieno,george.otieno14@example.com,+254733558592,Individual,Nyeri,Central,2024-04-05
+C0015,Cynthia Akinyi,cynthia.akinyi15@example.com,+254766195446,Individual,Nakuru,Rift Valley,2024-08-16
+C0016,Hassan Kilonzo,hassan.kilonzo16@example.com,+254711031339,Corporate,Kakamega,Western,2024-02-28
+C0017,Paul Wanjala,paul.wanjala17@example.com,+254769089811,SME,Kiambu,Central,2024-08-03
+C0018,Abdi Muriuki,abdi.muriuki18@example.com,+254746247362,SME,Mombasa,Coast,2024-09-23
+C0019,Edwin Akinyi,edwin.akinyi19@example.com,+254765943448,Corporate,Nairobi,Central,2023-09-15
+C0020,Grace Wafula,grace.wafula20@example.com,+254734159745,Individual,Uasin Gishu,Rift Valley,2024-06-26
+C0021,Achieng Munyasi,achieng.munyasi21@example.com,+254713164159,Individual,Bungoma,Western,2024-02-17
+C0022,Yvonne Kamau,yvonne.kamau22@example.com,+254791794735,Corporate,Nairobi,Central,2024-11-22
+C0023,Sharon Kilonzo,sharon.kilonzo23@example.com,+254746862130,Corporate,Kisii,Western,2024-04-13
+C0024,Achieng Kamau,achieng.kamau24@example.com,+254714261089,Corporate,Kisumu,Western,2023-11-09
+C0025,Wanjiku Kimani,wanjiku.kimani25@example.com,+254757576645,Individual,Mombasa,Coast,2023-09-05
+C0026,Paul Nyambura,paul.nyambura26@example.com,+254724386830,Individual,Machakos,Eastern,2023-03-12
+C0027,Ruth Chebet,ruth.chebet27@example.com,+254779460832,Individual,Kisii,Western,2024-03-10
+C0028,Ivy Akinyi,ivy.akinyi28@example.com,+254737458971,SME,Nakuru,Rift Valley,2023-04-21
+C0029,Caroline Ouma,caroline.ouma29@example.com,+254724248615,Individual,Uasin Gishu,Rift Valley,2023-08-14
+C0030,Frank Kilonzo,frank.kilonzo30@example.com,+254793529787,Individual,Kisumu,Western,2025-01-23
+C0031,Faith Kiptoo,faith.kiptoo31@example.com,+254747829470,Corporate,Kisumu,Western,2023-08-19
+C0032,Edwin Kiptoo,edwin.kiptoo32@example.com,+254793857136,SME,Meru,Eastern,2024-10-24
+C0033,James Munyasi,james.munyasi33@example.com,+254780562972,Individual,Kisii,Western,2025-06-18
+C0034,Mary Wafula,mary.wafula34@example.com,+254772209297,Individual,Machakos,Eastern,2024-03-28
+C0035,Caroline Mutua,caroline.mutua35@example.com,+254738660475,Corporate,Nyeri,Central,2023-07-16
+C0036,George Wafula,george.wafula36@example.com,+254749512203,SME,Kisii,Western,2023-06-18
+C0037,Abdi Muli,abdi.muli37@example.com,+254783890048,SME,Nairobi,Central,2023-06-10
+C0038,Samuel Muli,samuel.muli38@example.com,+254754813082,Individual,Machakos,Eastern,2023-08-08
+C0039,Martin Mutua,martin.mutua39@example.com,+254798782325,Individual,Nairobi,Central,2025-06-01
+C0040,David Maina,david.maina40@example.com,+254720444469,Individual,Mombasa,Coast,2023-11-19
+C0041,Mary Kilonzo,mary.kilonzo41@example.com,+254776087280,Individual,Uasin Gishu,Rift Valley,2024-10-31
+C0042,Victor Muli,victor.muli42@example.com,+254755090015,Individual,Kisii,Western,2023-06-06
+C0043,Mercy Mwangi,mercy.mwangi43@example.com,+254737246863,SME,Bungoma,Western,2025-04-30
+C0044,Brian Moraa,brian.moraa44@example.com,+254796271239,Individual,Meru,Eastern,2024-09-11
+C0045,Kevin Abdalla,kevin.abdalla45@example.com,+254743332659,Individual,Machakos,Eastern,2025-01-29
+C0046,Hassan Cheruiyot,hassan.cheruiyot46@example.com,+254776111482,Individual,Kakamega,Western,2023-04-28
+C0047,Faith Akinyi,faith.akinyi47@example.com,+254753091441,Individual,Kakamega,Western,2023-12-02
+C0048,Dennis Onyango,dennis.onyango48@example.com,+254718748782,Individual,Mombasa,Coast,2023-05-03
+C0049,Edwin Cheruiyot,edwin.cheruiyot49@example.com,+254739014739,Individual,Nyeri,Central,2024-05-26
+C0050,Wanjiku Wafula,wanjiku.wafula50@example.com,+254720662191,Individual,Kakamega,Western,2023-03-28
+C0051,Naomi Kilonzo,naomi.kilonzo51@example.com,+254730051672,Individual,Meru,Eastern,2025-05-04
+C0052,Paul Wafula,paul.wafula52@example.com,+254749490724,Individual,Bungoma,Western,2024-03-01
+C0053,Michael Ouma,michael.ouma53@example.com,+254734483413,Individual,Kisumu,Western,2023-01-28
+C0054,Dennis Njoroge,dennis.njoroge54@example.com,+254798710131,Individual,Nairobi,Central,2024-05-28
+C0055,Martin Chebet,martin.chebet55@example.com,+254711330349,SME,Nakuru,Rift Valley,2023-01-13
+C0056,Paul Kilonzo,paul.kilonzo56@example.com,+254739133620,SME,Kisii,Western,2024-02-28
+C0057,Samuel Wanjala,samuel.wanjala57@example.com,+254794870718,Corporate,Nairobi,Central,2024-08-19
+C0058,Naomi Cheruiyot,naomi.cheruiyot58@example.com,+254782378459,SME,Kakamega,Western,2024-01-06
+C0059,Esther Omondi,esther.omondi59@example.com,+254728719384,SME,Kakamega,Western,2024-11-05
+C0060,Faith Mwangi,faith.mwangi60@example.com,+254777120287,Individual,Kiambu,Central,2023-12-21
+C0061,Joseph Kariuki,joseph.kariuki61@example.com,+254761891711,Individual,Nyeri,Central,2025-02-06
+C0062,Anne Wekesa,anne.wekesa62@example.com,+254726997016,Individual,Kiambu,Central,2025-01-22
+C0063,Paul Moraa,paul.moraa63@example.com,+254794584977,SME,Kisii,Western,2023-04-15
+C0064,Paul Munyasi,paul.munyasi64@example.com,+254757095679,SME,Uasin Gishu,Rift Valley,2025-04-10
+C0065,George Maina,george.maina65@example.com,+254735936231,SME,Uasin Gishu,Rift Valley,2024-09-22
+C0066,Joseph Chebet,joseph.chebet66@example.com,+254798729343,SME,Uasin Gishu,Rift Valley,2023-12-06
+C0067,Rose Omondi,rose.omondi67@example.com,+254790279506,SME,Nyeri,Central,2024-10-10
+C0068,Edwin Kilonzo,edwin.kilonzo68@example.com,+254735475374,Individual,Meru,Eastern,2024-12-23
+C0069,Kevin Mutua,kevin.mutua69@example.com,+254719298602,Individual,Kisii,Western,2024-08-22
+C0070,John Wanjala,john.wanjala70@example.com,+254718558316,Individual,Kisumu,Western,2025-01-27
+C0071,Mercy Mbugua,mercy.mbugua71@example.com,+254774611899,Individual,Mombasa,Coast,2024-04-10
+C0072,Samuel Nyambura,samuel.nyambura72@example.com,+254752690760,Individual,Nairobi,Central,2024-02-20
+C0073,Esther Njoroge,esther.njoroge73@example.com,+254734926039,Individual,Kiambu,Central,2023-08-26
+C0074,Mercy Omondi,mercy.omondi74@example.com,+254728752464,Individual,Kakamega,Western,2024-11-08
+C0075,Achieng Musyoka,achieng.musyoka75@example.com,+254790541478,Corporate,Meru,Eastern,2023-11-09
+C0076,Peter Moraa,peter.moraa76@example.com,+254787917513,Individual,Kakamega,Western,2024-11-12
+C0077,Martin Mwangi,martin.mwangi77@example.com,+254747472699,Individual,Nairobi,Central,2024-09-03
+C0078,James Moraa,james.moraa78@example.com,+254794722937,Corporate,Nyeri,Central,2025-06-17
+C0079,Naomi Nyambura,naomi.nyambura79@example.com,+254748423128,Individual,Kisii,Western,2024-05-06
+C0080,Naomi Akinyi,naomi.akinyi80@example.com,+254715320523,Individual,Kisii,Western,2025-06-08
+C0081,Sharon Nyambura,sharon.nyambura81@example.com,+254768288379,Individual,Nakuru,Rift Valley,2023-11-04
+C0082,Kevin Chebet,kevin.chebet82@example.com,+254791485772,Individual,Bungoma,Western,2023-12-23
+C0083,Nancy Mutua,nancy.mutua83@example.com,+254713120708,Individual,Nakuru,Rift Valley,2025-01-09
+C0084,Joy Muriuki,joy.muriuki84@example.com,+254769333201,Corporate,Meru,Eastern,2023-06-12
+C0085,Brian Maina,brian.maina85@example.com,+254722738873,Corporate,Nakuru,Rift Valley,2024-07-18
+C0086,James Musyoka,james.musyoka86@example.com,+254760344350,Individual,Kisii,Western,2024-11-01
+C0087,Hassan Munyasi,hassan.munyasi87@example.com,+254768871821,Corporate,Bungoma,Western,2024-04-10
+C0088,Joy Moraa,joy.moraa88@example.com,+254777736381,Corporate,Kiambu,Central,2024-06-12
+C0089,George Kamau,george.kamau89@example.com,+254785673081,SME,Kiambu,Central,2024-04-08
+C0090,Michael Nyambura,michael.nyambura90@example.com,+254711088731,Individual,Machakos,Eastern,2025-02-03
+C0091,Beatrice Onyango,beatrice.onyango91@example.com,+254751143818,SME,Nairobi,Central,2024-10-23
+C0092,Martin Kariuki,martin.kariuki92@example.com,+254770261458,SME,Meru,Eastern,2024-09-05
+C0093,Edwin Abdalla,edwin.abdalla93@example.com,+254737958801,Corporate,Bungoma,Western,2024-02-16
+C0094,Grace Musyoka,grace.musyoka94@example.com,+254756789959,SME,Mombasa,Coast,2023-11-22
+C0095,Lucy Ouma,lucy.ouma95@example.com,+254723198017,Individual,Kisumu,Western,2023-09-30
+C0096,Abdi Kariuki,abdi.kariuki96@example.com,+254728196512,Corporate,Machakos,Eastern,2025-01-06
+C0097,Frank Muli,frank.muli97@example.com,+254757818395,Individual,Kakamega,Western,2023-07-06
+C0098,Paul Abdalla,paul.abdalla98@example.com,+254771780868,Individual,Bungoma,Western,2023-03-19
+C0099,Rose Kariuki,rose.kariuki99@example.com,+254792984255,Individual,Nyeri,Central,2023-04-10
+C0100,Yvonne Kimani,yvonne.kimani100@example.com,+254726725411,Corporate,Bungoma,Western,2023-01-02
+C0101,Brian Kariuki,brian.kariuki101@example.com,+254744011394,Corporate,Nyeri,Central,2024-10-30
+C0102,Grace Muthoni,grace.muthoni102@example.com,+254759551857,Individual,Uasin Gishu,Rift Valley,2024-09-12
+C0103,Wanjiku Wanjala,wanjiku.wanjala103@example.com,+254785288600,Individual,Mombasa,Coast,2023-05-28
+C0104,Samuel Musyoka,samuel.musyoka104@example.com,+254731427069,Individual,Kiambu,Central,2024-03-02
+C0105,Nancy Kamau,nancy.kamau105@example.com,+254780690361,SME,Kisii,Western,2024-02-18
+C0106,Hassan Kariuki,hassan.kariuki106@example.com,+254790333871,Individual,Nakuru,Rift Valley,2023-02-12
+C0107,Sharon Kilonzo,sharon.kilonzo107@example.com,+254722675748,Individual,Uasin Gishu,Rift Valley,2023-12-18
+C0108,James Muli,james.muli108@example.com,+254757315454,Individual,Meru,Eastern,2024-02-20
+C0109,James Odhiambo,james.odhiambo109@example.com,+254714206858,SME,Nyeri,Central,2023-02-08
+C0110,Esther Nyambura,esther.nyambura110@example.com,+254726052493,Individual,Kisii,Western,2023-11-13
+C0111,Ivy Munyasi,ivy.munyasi111@example.com,+254718546183,Corporate,Nyeri,Central,2023-09-01
+C0112,Victor Munyasi,victor.munyasi112@example.com,+254776946161,Individual,Meru,Eastern,2024-01-30
+C0113,Faith Mwangi,faith.mwangi113@example.com,+254722201337,Individual,Bungoma,Western,2024-06-28
+C0114,Naomi Nyambura,naomi.nyambura114@example.com,+254785192901,SME,Kisumu,Western,2024-09-02
+C0115,Paul Munyasi,paul.munyasi115@example.com,+254761452113,Corporate,Nyeri,Central,2025-04-20
+C0116,Joseph Akinyi,joseph.akinyi116@example.com,+254720590819,Individual,Nakuru,Rift Valley,2023-10-04
+C0117,Joseph Kamau,joseph.kamau117@example.com,+254778131345,SME,Nakuru,Rift Valley,2024-03-29
+C0118,Anne Onyango,anne.onyango118@example.com,+254768196011,SME,Mombasa,Coast,2023-12-03
+C0119,George Muli,george.muli119@example.com,+254751102278,SME,Kiambu,Central,2025-01-21
+C0120,Faith Moraa,faith.moraa120@example.com,+254790506956,Individual,Kisumu,Western,2025-01-05
+C0121,Mary Munyasi,mary.munyasi121@example.com,+254712852703,Individual,Kisii,Western,2024-01-31
+C0122,Dennis Moraa,dennis.moraa122@example.com,+254720130902,Individual,Mombasa,Coast,2023-02-26
+C0123,Alice Munyasi,alice.munyasi123@example.com,+254747611469,SME,Kakamega,Western,2025-02-25
+C0124,Naomi Onyango,naomi.onyango124@example.com,+254770895561,Individual,Machakos,Eastern,2023-03-08
+C0125,Lucy Kiptoo,lucy.kiptoo125@example.com,+254711858810,Corporate,Kisii,Western,2023-03-01
+C0126,James Wanjala,james.wanjala126@example.com,+254795393104,Individual,Meru,Eastern,2025-01-28
+C0127,Nancy Kamau,nancy.kamau127@example.com,+254760239742,Individual,Nakuru,Rift Valley,2024-11-09
+C0128,Nancy Kiptoo,nancy.kiptoo128@example.com,+254725440238,Individual,Kisii,Western,2024-08-20
+C0129,Caroline Abdalla,caroline.abdalla129@example.com,+254750511800,Individual,Bungoma,Western,2024-03-04
+C0130,Yvonne Mutua,yvonne.mutua130@example.com,+254781582056,Individual,Meru,Eastern,2024-06-21
+C0131,Faith Mwangi,faith.mwangi131@example.com,+254754818679,Individual,Kisumu,Western,2024-11-14
+C0132,Grace Munyasi,grace.munyasi132@example.com,+254789478241,Individual,Bungoma,Western,2024-11-20
+C0133,Abdi Muli,abdi.muli133@example.com,+254741617566,SME,Machakos,Eastern,2025-02-24
+C0134,Joseph Kariuki,joseph.kariuki134@example.com,+254735050507,Individual,Kakamega,Western,2024-03-18
+C0135,Esther Muli,esther.muli135@example.com,+254769371147,Individual,Kakamega,Western,2024-06-30
+C0136,Dennis Chebet,dennis.chebet136@example.com,+254764675153,Individual,Kakamega,Western,2024-02-11
+C0137,Esther Cheruiyot,esther.cheruiyot137@example.com,+254710287318,Individual,Kiambu,Central,2024-06-16
+C0138,Sharon Muthoni,sharon.muthoni138@example.com,+254764641836,Individual,Kiambu,Central,2023-11-27
+C0139,Ivy Mutua,ivy.mutua139@example.com,+254742245060,Individual,Mombasa,Coast,2025-04-04
+C0140,Nancy Kimani,nancy.kimani140@example.com,+254795005234,Individual,Nairobi,Central,2025-05-21
+C0141,Caroline Mbugua,caroline.mbugua141@example.com,+254727160521,SME,Nairobi,Central,2023-10-22
+C0142,Wanjiku Mwangi,wanjiku.mwangi142@example.com,+254740427621,Individual,Kiambu,Central,2023-10-18
+C0143,Lucy Nyambura,lucy.nyambura143@example.com,+254797645996,Individual,Nairobi,Central,2025-04-27
+C0144,Lucy Kariuki,lucy.kariuki144@example.com,+254795452525,Individual,Machakos,Eastern,2024-09-16
+C0145,Abdi Ouma,abdi.ouma145@example.com,+254773469292,Corporate,Nyeri,Central,2023-06-10
+C0146,Naomi Mwangi,naomi.mwangi146@example.com,+254763323243,Individual,Nyeri,Central,2023-04-18
+C0147,Cynthia Moraa,cynthia.moraa147@example.com,+254753275072,SME,Machakos,Eastern,2023-05-30
+C0148,Alice Wekesa,alice.wekesa148@example.com,+254786086124,Individual,Nakuru,Rift Valley,2024-12-30
+C0149,Abdi Wekesa,abdi.wekesa149@example.com,+254799484785,SME,Nakuru,Rift Valley,2025-02-05
+C0150,Ruth Muriuki,ruth.muriuki150@example.com,+254714372664,Corporate,Kisii,Western,2023-07-05
+C0151,Wanjiku Muli,wanjiku.muli151@example.com,+254723023078,Individual,Kisii,Western,2025-03-09
+C0152,Cynthia Akinyi,cynthia.akinyi152@example.com,+254791103692,Individual,Bungoma,Western,2023-04-16
+C0153,Beatrice Kimani,beatrice.kimani153@example.com,+254728331819,Individual,Mombasa,Coast,2025-03-17
+C0154,Joseph Muthoni,joseph.muthoni154@example.com,+254713454663,Individual,Kakamega,Western,2023-06-11
+C0155,Esther Nyambura,esther.nyambura155@example.com,+254715810232,Individual,Nairobi,Central,2024-02-01
+C0156,James Kiptoo,james.kiptoo156@example.com,+254723828451,SME,Nakuru,Rift Valley,2024-07-28
+C0157,Anne Muriuki,anne.muriuki157@example.com,+254791730080,Individual,Mombasa,Coast,2024-08-14
+C0158,Alice Maina,alice.maina158@example.com,+254783379026,SME,Machakos,Eastern,2024-12-19
+C0159,Sharon Nyambura,sharon.nyambura159@example.com,+254728176000,SME,Nyeri,Central,2023-05-31
+C0160,Anne Chebet,anne.chebet160@example.com,+254754265420,SME,Mombasa,Coast,2023-04-29
+C0161,Nancy Wekesa,nancy.wekesa161@example.com,+254718067865,Individual,Uasin Gishu,Rift Valley,2024-04-13
+C0162,Grace Mutua,grace.mutua162@example.com,+254733100599,SME,Kakamega,Western,2023-10-01
+C0163,James Nyambura,james.nyambura163@example.com,+254767697290,Individual,Uasin Gishu,Rift Valley,2024-08-02
+C0164,Mercy Maina,mercy.maina164@example.com,+254748614579,Individual,Mombasa,Coast,2024-01-13
+C0165,Esther Kilonzo,esther.kilonzo165@example.com,+254714674419,SME,Meru,Eastern,2024-07-02
+C0166,Lucy Koech,lucy.koech166@example.com,+254782500038,Corporate,Nakuru,Rift Valley,2023-04-26
+C0167,Abdi Muthoni,abdi.muthoni167@example.com,+254715350672,Individual,Bungoma,Western,2023-02-20
+C0168,Achieng Mwangi,achieng.mwangi168@example.com,+254746224246,SME,Machakos,Eastern,2023-01-29
+C0169,Samuel Kiptoo,samuel.kiptoo169@example.com,+254756098069,Individual,Uasin Gishu,Rift Valley,2024-11-26
+C0170,Frank Wanjala,frank.wanjala170@example.com,+254722842992,SME,Kisumu,Western,2024-06-27
+C0171,Hassan Muli,hassan.muli171@example.com,+254751487584,SME,Nakuru,Rift Valley,2024-07-05
+C0172,Dennis Chebet,dennis.chebet172@example.com,+254769235562,Individual,Machakos,Eastern,2024-10-01
+C0173,Cynthia Maina,cynthia.maina173@example.com,+254741882960,Individual,Kisii,Western,2023-02-10
+C0174,Peter Cheruiyot,peter.cheruiyot174@example.com,+254749082560,Individual,Nairobi,Central,2023-03-30
+C0175,Alice Kamau,alice.kamau175@example.com,+254715211591,Corporate,Nyeri,Central,2024-09-25
+C0176,Yvonne Moraa,yvonne.moraa176@example.com,+254781533791,Individual,Kiambu,Central,2024-05-10
+C0177,Mary Nyambura,mary.nyambura177@example.com,+254779735278,Individual,Uasin Gishu,Rift Valley,2024-12-27
+C0178,Nancy Kilonzo,nancy.kilonzo178@example.com,+254767040320,Individual,Kisumu,Western,2023-09-01
+C0179,Faith Muli,faith.muli179@example.com,+254710235715,SME,Nakuru,Rift Valley,2025-03-30
+C0180,Victor Odhiambo,victor.odhiambo180@example.com,+254776936073,Individual,Kisumu,Western,2023-03-12
+C0181,Faith Nyambura,faith.nyambura181@example.com,+254715942476,Individual,Nyeri,Central,2023-03-23
+C0182,Achieng Otieno,achieng.otieno182@example.com,+254763489797,Corporate,Nyeri,Central,2025-05-11
+C0183,Abdi Mutua,abdi.mutua183@example.com,+254789961817,Individual,Nairobi,Central,2023-02-05
+C0184,Yvonne Maina,yvonne.maina184@example.com,+254716467460,Individual,Nyeri,Central,2025-05-23
+C0185,Rose Kamau,rose.kamau185@example.com,+254754944495,SME,Meru,Eastern,2023-08-03
+C0186,Achieng Cheruiyot,achieng.cheruiyot186@example.com,+254787814459,Individual,Nyeri,Central,2024-11-15
+C0187,Paul Wekesa,paul.wekesa187@example.com,+254785575840,Individual,Meru,Eastern,2023-05-14
+C0188,Lucy Otieno,lucy.otieno188@example.com,+254758791101,Individual,Mombasa,Coast,2025-04-16
+C0189,Cynthia Kariuki,cynthia.kariuki189@example.com,+254744467711,SME,Meru,Eastern,2024-12-16
+C0190,Mary Musyoka,mary.musyoka190@example.com,+254759764972,Individual,Nakuru,Rift Valley,2025-01-20
+C0191,Wanjiku Muriuki,wanjiku.muriuki191@example.com,+254742826081,Corporate,Kisumu,Western,2023-08-17
+C0192,John Onyango,john.onyango192@example.com,+254775988946,SME,Kakamega,Western,2025-03-10
+C0193,Faith Wekesa,faith.wekesa193@example.com,+254774281791,Individual,Uasin Gishu,Rift Valley,2023-01-07
+C0194,Joseph Muriuki,joseph.muriuki194@example.com,+254778035517,Individual,Nakuru,Rift Valley,2023-02-26
+C0195,Joseph Wanjala,joseph.wanjala195@example.com,+254737361630,SME,Uasin Gishu,Rift Valley,2023-10-16
+C0196,Frank Mutua,frank.mutua196@example.com,+254755201481,Individual,Nairobi,Central,2025-04-27
+C0197,Frank Wekesa,frank.wekesa197@example.com,+254748965729,Individual,Kisumu,Western,2023-06-15
+C0198,Mary Chebet,mary.chebet198@example.com,+254711009771,SME,Meru,Eastern,2023-01-27
+C0199,Joy Otieno,joy.otieno199@example.com,+254751462883,SME,Nakuru,Rift Valley,2024-09-25
+C0200,Peter Kimani,peter.kimani200@example.com,+254778433718,Individual,Uasin Gishu,Rift Valley,2024-09-13
+C0201,Abdi Otieno,abdi.otieno201@example.com,+254727958689,Individual,Bungoma,Western,2024-03-09
+C0202,Anne Wekesa,anne.wekesa202@example.com,+254776754737,Individual,Kiambu,Central,2024-07-12
+C0203,Frank Kariuki,frank.kariuki203@example.com,+254787367777,Individual,Nakuru,Rift Valley,2024-06-05
+C0204,Yvonne Wekesa,yvonne.wekesa204@example.com,+254777069000,SME,Nakuru,Rift Valley,2024-03-24
+C0205,Michael Moraa,michael.moraa205@example.com,+254742494902,Individual,Uasin Gishu,Rift Valley,2023-01-13
+C0206,Ruth Kiptoo,ruth.kiptoo206@example.com,+254767948566,Individual,Nyeri,Central,2023-06-20
+C0207,Peter Cheruiyot,peter.cheruiyot207@example.com,+254731677099,Individual,Bungoma,Western,2023-05-03
+C0208,Lucy Mutua,lucy.mutua208@example.com,+254728559414,SME,Nakuru,Rift Valley,2024-03-15
+C0209,Paul Mutua,paul.mutua209@example.com,+254764744505,Individual,Uasin Gishu,Rift Valley,2024-03-24
+C0210,Edwin Wekesa,edwin.wekesa210@example.com,+254712790720,Individual,Nairobi,Central,2025-01-05
+C0211,Yvonne Abdalla,yvonne.abdalla211@example.com,+254716120439,Individual,Nairobi,Central,2024-12-03
+C0212,Joy Muli,joy.muli212@example.com,+254766306318,Individual,Nairobi,Central,2024-05-15
+C0213,Achieng Wekesa,achieng.wekesa213@example.com,+254744662375,Individual,Kiambu,Central,2024-10-11
+C0214,Martin Kiptoo,martin.kiptoo214@example.com,+254779991685,Corporate,Meru,Eastern,2023-03-14
+C0215,Abdi Akinyi,abdi.akinyi215@example.com,+254782800287,Individual,Bungoma,Western,2024-01-18
+C0216,Ruth Muli,ruth.muli216@example.com,+254775552200,Individual,Bungoma,Western,2023-08-25
+C0217,Frank Maina,frank.maina217@example.com,+254722580949,Individual,Uasin Gishu,Rift Valley,2024-09-04
+C0218,Michael Kilonzo,michael.kilonzo218@example.com,+254786471487,Individual,Meru,Eastern,2025-05-01
+C0219,Naomi Munyasi,naomi.munyasi219@example.com,+254767981016,Individual,Nyeri,Central,2024-02-23
+C0220,Naomi Ouma,naomi.ouma220@example.com,+254750430534,SME,Kisumu,Western,2023-09-27
+C0221,Joy Kiptoo,joy.kiptoo221@example.com,+254769292300,Individual,Kisii,Western,2023-02-19
+C0222,Faith Akinyi,faith.akinyi222@example.com,+254764875452,Individual,Nyeri,Central,2024-03-29
+C0223,Joy Maina,joy.maina223@example.com,+254740143061,Individual,Nyeri,Central,2024-04-27
+C0224,Edwin Akinyi,edwin.akinyi224@example.com,+254734599486,Individual,Mombasa,Coast,2024-05-03
+C0225,Achieng Nyambura,achieng.nyambura225@example.com,+254726618628,Individual,Nyeri,Central,2024-08-10
+C0226,Edwin Njoroge,edwin.njoroge226@example.com,+254747036319,Individual,Nairobi,Central,2023-08-27
+C0227,Lilian Muriuki,lilian.muriuki227@example.com,+254710649534,SME,Nairobi,Central,2023-06-07
+C0228,Ruth Kamau,ruth.kamau228@example.com,+254723377810,SME,Mombasa,Coast,2025-02-18
+C0229,Martin Onyango,martin.onyango229@example.com,+254762518327,SME,Kisumu,Western,2023-11-05
+C0230,Cynthia Kariuki,cynthia.kariuki230@example.com,+254774448255,SME,Nairobi,Central,2023-08-15
+C0231,Ruth Maina,ruth.maina231@example.com,+254770615901,Individual,Uasin Gishu,Rift Valley,2025-04-11
+C0232,David Wafula,david.wafula232@example.com,+254772856493,Individual,Meru,Eastern,2024-10-11
+C0233,Lucy Abdalla,lucy.abdalla233@example.com,+254721541147,Individual,Kisumu,Western,2024-05-20
+C0234,Cynthia Cheruiyot,cynthia.cheruiyot234@example.com,+254772933037,Individual,Kisumu,Western,2023-08-17
+C0235,Achieng Chebet,achieng.chebet235@example.com,+254776289766,Individual,Machakos,Eastern,2023-09-26
+C0236,Lucy Abdalla,lucy.abdalla236@example.com,+254765339206,SME,Kiambu,Central,2023-06-21
+C0237,Esther Njoroge,esther.njoroge237@example.com,+254737189543,Individual,Uasin Gishu,Rift Valley,2023-06-06
+C0238,Edwin Wafula,edwin.wafula238@example.com,+254768345341,Individual,Nakuru,Rift Valley,2024-06-13
+C0239,Brian Koech,brian.koech239@example.com,+254722115612,Individual,Kisumu,Western,2025-01-27
+C0240,Abdi Mwangi,abdi.mwangi240@example.com,+254745710470,Individual,Kisumu,Western,2024-03-04
+C0241,Lucy Njoroge,lucy.njoroge241@example.com,+254724281033,Individual,Nairobi,Central,2023-08-20
+C0242,Lucy Cheruiyot,lucy.cheruiyot242@example.com,+254735863087,Individual,Kakamega,Western,2025-01-28
+C0243,Samuel Kiptoo,samuel.kiptoo243@example.com,+254772111625,Individual,Mombasa,Coast,2024-05-07
+C0244,Frank Moraa,frank.moraa244@example.com,+254796977656,Individual,Kisumu,Western,2023-07-05
+C0245,Mary Musyoka,mary.musyoka245@example.com,+254713173564,Individual,Mombasa,Coast,2023-09-15
+C0246,Joy Kamau,joy.kamau246@example.com,+254743779818,Corporate,Kiambu,Central,2024-07-30
+C0247,Brian Omondi,brian.omondi247@example.com,+254786350919,Individual,Bungoma,Western,2023-06-22
+C0248,Esther Moraa,esther.moraa248@example.com,+254779308001,Individual,Nyeri,Central,2025-02-18
+C0249,Martin Odhiambo,martin.odhiambo249@example.com,+254776744023,Individual,Kiambu,Central,2025-03-12
+C0250,Ruth Moraa,ruth.moraa250@example.com,+254713545550,SME,Uasin Gishu,Rift Valley,2025-02-19
+C0251,Lucy Kamau,lucy.kamau251@example.com,+254714094003,Individual,Bungoma,Western,2023-08-05
+C0252,Yvonne Otieno,yvonne.otieno252@example.com,+254759619336,Individual,Bungoma,Western,2024-03-01
+C0253,Beatrice Cheruiyot,beatrice.cheruiyot253@example.com,+254719410155,Individual,Nairobi,Central,2024-12-12
+C0254,Wanjiku Kariuki,wanjiku.kariuki254@example.com,+254747895958,Individual,Kisumu,Western,2023-07-14
+C0255,Joseph Muli,joseph.muli255@example.com,+254739625269,SME,Kisii,Western,2023-06-08
+C0256,Abdi Muriuki,abdi.muriuki256@example.com,+254758070144,Individual,Bungoma,Western,2025-01-04
+C0257,Mary Mwangi,mary.mwangi257@example.com,+254798276982,SME,Uasin Gishu,Rift Valley,2023-11-21
+C0258,Dennis Muriuki,dennis.muriuki258@example.com,+254763591932,Individual,Kisumu,Western,2025-05-12
+C0259,Dennis Onyango,dennis.onyango259@example.com,+254744064297,Individual,Kakamega,Western,2025-01-26
+C0260,Lilian Cheruiyot,lilian.cheruiyot260@example.com,+254784436310,Individual,Nakuru,Rift Valley,2024-07-22
+C0261,Frank Muthoni,frank.muthoni261@example.com,+254790910537,Individual,Nyeri,Central,2023-06-12
+C0262,Mary Kimani,mary.kimani262@example.com,+254777434664,Individual,Kakamega,Western,2025-01-25
+C0263,Joy Kimani,joy.kimani263@example.com,+254721898905,Corporate,Meru,Eastern,2024-12-05
+C0264,Joy Ouma,joy.ouma264@example.com,+254752899940,Individual,Nakuru,Rift Valley,2023-04-25
+C0265,James Cheruiyot,james.cheruiyot265@example.com,+254796867889,Individual,Kisii,Western,2023-09-09
+C0266,Naomi Muriuki,naomi.muriuki266@example.com,+254799607753,Individual,Nairobi,Central,2023-02-23
+C0267,Mercy Mbugua,mercy.mbugua267@example.com,+254781132392,Individual,Kakamega,Western,2023-01-23
+C0268,Brian Akinyi,brian.akinyi268@example.com,+254724973662,Individual,Mombasa,Coast,2024-06-10
+C0269,Hassan Muli,hassan.muli269@example.com,+254725051761,Individual,Nyeri,Central,2024-09-22
+C0270,Paul Kiptoo,paul.kiptoo270@example.com,+254713887197,Individual,Kiambu,Central,2024-11-02
+C0271,Samuel Wanjala,samuel.wanjala271@example.com,+254781916789,Individual,Nakuru,Rift Valley,2023-06-20
+C0272,Sharon Odhiambo,sharon.odhiambo272@example.com,+254732958416,Individual,Bungoma,Western,2023-08-26
+C0273,James Nyambura,james.nyambura273@example.com,+254799297799,SME,Nyeri,Central,2023-09-16
+C0274,Alice Ouma,alice.ouma274@example.com,+254763999327,Individual,Kisii,Western,2023-01-05
+C0275,Lucy Njoroge,lucy.njoroge275@example.com,+254715500681,SME,Kisumu,Western,2025-05-14
+C0276,Cynthia Omondi,cynthia.omondi276@example.com,+254711773415,Individual,Meru,Eastern,2023-06-29
+C0277,Wanjiku Nyambura,wanjiku.nyambura277@example.com,+254752454548,SME,Kiambu,Central,2024-07-09
+C0278,Samuel Kiptoo,samuel.kiptoo278@example.com,+254715330917,Individual,Kakamega,Western,2023-12-25
+C0279,Peter Njoroge,peter.njoroge279@example.com,+254742294160,Individual,Kisii,Western,2024-11-21
+C0280,Caroline Abdalla,caroline.abdalla280@example.com,+254746102854,SME,Kiambu,Central,2025-02-13
+C0281,Kevin Onyango,kevin.onyango281@example.com,+254738235240,Individual,Nairobi,Central,2023-09-12
+C0282,Sharon Koech,sharon.koech282@example.com,+254735673127,SME,Kakamega,Western,2025-01-01
+C0283,Brian Wekesa,brian.wekesa283@example.com,+254772790406,Individual,Machakos,Eastern,2023-09-26
+C0284,Samuel Nyambura,samuel.nyambura284@example.com,+254744776153,Corporate,Machakos,Eastern,2023-07-08
+C0285,Paul Wanjala,paul.wanjala285@example.com,+254757991866,Individual,Mombasa,Coast,2024-06-14
+C0286,Achieng Njoroge,achieng.njoroge286@example.com,+254711218025,Individual,Kisii,Western,2023-11-05
+C0287,Achieng Kamau,achieng.kamau287@example.com,+254745856121,Individual,Nyeri,Central,2024-06-09
+C0288,Samuel Mwangi,samuel.mwangi288@example.com,+254747412505,Individual,Machakos,Eastern,2023-11-21
+C0289,Samuel Mbugua,samuel.mbugua289@example.com,+254798643039,Individual,Kakamega,Western,2025-03-14
+C0290,Paul Abdalla,paul.abdalla290@example.com,+254784652013,Individual,Meru,Eastern,2024-01-17
+C0291,Lucy Wanjala,lucy.wanjala291@example.com,+254712281292,Individual,Kakamega,Western,2023-02-14
+C0292,Cynthia Abdalla,cynthia.abdalla292@example.com,+254733025264,Corporate,Nyeri,Central,2024-07-12
+C0293,Peter Otieno,peter.otieno293@example.com,+254721411028,Individual,Uasin Gishu,Rift Valley,2024-07-13
+C0294,Rose Munyasi,rose.munyasi294@example.com,+254719141343,Corporate,Nyeri,Central,2025-04-25
+C0295,Caroline Wanjala,caroline.wanjala295@example.com,+254768421858,Individual,Uasin Gishu,Rift Valley,2024-10-17
+C0296,Beatrice Kiptoo,beatrice.kiptoo296@example.com,+254770482296,SME,Meru,Eastern,2023-02-10
+C0297,Martin Mutua,martin.mutua297@example.com,+254763455744,Individual,Machakos,Eastern,2025-05-08
+C0298,Cynthia Muli,cynthia.muli298@example.com,+254749203835,Corporate,Kiambu,Central,2023-02-26
+C0299,Edwin Omondi,edwin.omondi299@example.com,+254727672441,Individual,Meru,Eastern,2023-01-05
+C0300,Brian Chebet,brian.chebet300@example.com,+254718922659,Individual,Kiambu,Central,2023-04-22
+C0301,Achieng Maina,achieng.maina301@example.com,+254727782850,Individual,Mombasa,Coast,2023-07-22
+C0302,Michael Abdalla,michael.abdalla302@example.com,+254788004434,Individual,Nairobi,Central,2024-08-03
+C0303,Dennis Akinyi,dennis.akinyi303@example.com,+254726838724,Individual,Meru,Eastern,2023-09-13
+C0304,Rose Muthoni,rose.muthoni304@example.com,+254741304015,Corporate,Kiambu,Central,2023-08-18
+C0305,Abdi Kimani,abdi.kimani305@example.com,+254742836525,SME,Nakuru,Rift Valley,2023-02-16
+C0306,Joy Muriuki,joy.muriuki306@example.com,+254729400249,SME,Nakuru,Rift Valley,2024-08-30
+C0307,Martin Omondi,martin.omondi307@example.com,+254793450433,SME,Kakamega,Western,2024-11-06
+C0308,Peter Otieno,peter.otieno308@example.com,+254739765900,Corporate,Nairobi,Central,2023-08-28
+C0309,Lucy Chebet,lucy.chebet309@example.com,+254795230171,Individual,Bungoma,Western,2024-12-05
+C0310,Ruth Mwangi,ruth.mwangi310@example.com,+254757531691,SME,Nairobi,Central,2024-04-04
+C0311,Joseph Maina,joseph.maina311@example.com,+254792485053,Individual,Kisii,Western,2024-04-27
+C0312,David Koech,david.koech312@example.com,+254742029735,Individual,Uasin Gishu,Rift Valley,2023-11-22
+C0313,George Munyasi,george.munyasi313@example.com,+254784231304,SME,Kiambu,Central,2024-12-25
+C0314,Beatrice Mwangi,beatrice.mwangi314@example.com,+254759310719,Individual,Meru,Eastern,2023-06-20
+C0315,Kevin Mutua,kevin.mutua315@example.com,+254752169532,Individual,Kisii,Western,2023-08-28
+C0316,Abdi Nyambura,abdi.nyambura316@example.com,+254738452326,Individual,Kisii,Western,2023-04-20
+C0317,Yvonne Wafula,yvonne.wafula317@example.com,+254788376488,Individual,Bungoma,Western,2024-04-10
+C0318,Victor Kamau,victor.kamau318@example.com,+254768795228,SME,Bungoma,Western,2024-03-05
+C0319,Peter Munyasi,peter.munyasi319@example.com,+254757402855,Individual,Kiambu,Central,2024-08-17
+C0320,Cynthia Muli,cynthia.muli320@example.com,+254751608865,Individual,Bungoma,Western,2024-09-29
+C0321,Frank Odhiambo,frank.odhiambo321@example.com,+254790199531,SME,Mombasa,Coast,2025-06-08
+C0322,James Muli,james.muli322@example.com,+254748034913,SME,Kisii,Western,2025-04-30
+C0323,Victor Wanjala,victor.wanjala323@example.com,+254778948276,Individual,Kisumu,Western,2023-03-10
+C0324,Mary Muthoni,mary.muthoni324@example.com,+254757708513,Individual,Nairobi,Central,2025-05-04
+C0325,Samuel Muriuki,samuel.muriuki325@example.com,+254783946894,Individual,Kisumu,Western,2023-05-07
+C0326,Anne Mwangi,anne.mwangi326@example.com,+254795798581,Individual,Kakamega,Western,2023-07-22
+C0327,Nancy Odhiambo,nancy.odhiambo327@example.com,+254711927552,SME,Kiambu,Central,2025-06-11
+C0328,Samuel Abdalla,samuel.abdalla328@example.com,+254716273942,Corporate,Kiambu,Central,2024-08-13
+C0329,Abdi Kamau,abdi.kamau329@example.com,+254767988453,SME,Meru,Eastern,2025-03-05
+C0330,Abdi Chebet,abdi.chebet330@example.com,+254769609285,Individual,Kakamega,Western,2024-02-03
+C0331,Beatrice Cheruiyot,beatrice.cheruiyot331@example.com,+254715519606,Individual,Kisumu,Western,2023-02-15
+C0332,Lilian Kariuki,lilian.kariuki332@example.com,+254719479507,Individual,Uasin Gishu,Rift Valley,2024-06-06
+C0333,Ivy Musyoka,ivy.musyoka333@example.com,+254752258560,Individual,Machakos,Eastern,2025-04-23
+C0334,Edwin Mutua,edwin.mutua334@example.com,+254767673898,Corporate,Uasin Gishu,Rift Valley,2025-04-12
+C0335,Lucy Akinyi,lucy.akinyi335@example.com,+254724778436,Individual,Uasin Gishu,Rift Valley,2023-05-04
+C0336,Michael Onyango,michael.onyango336@example.com,+254777600324,Individual,Machakos,Eastern,2024-03-30
+C0337,James Omondi,james.omondi337@example.com,+254797844593,Individual,Nakuru,Rift Valley,2024-07-24
+C0338,Mercy Cheruiyot,mercy.cheruiyot338@example.com,+254717882468,Individual,Nakuru,Rift Valley,2023-05-31
+C0339,Alice Otieno,alice.otieno339@example.com,+254768819259,Individual,Machakos,Eastern,2023-06-22
+C0340,Grace Moraa,grace.moraa340@example.com,+254711549133,Individual,Meru,Eastern,2024-06-20
+C0341,David Maina,david.maina341@example.com,+254715120291,Individual,Uasin Gishu,Rift Valley,2024-06-13
+C0342,Cynthia Akinyi,cynthia.akinyi342@example.com,+254766207133,Individual,Machakos,Eastern,2023-08-22
+C0343,Martin Odhiambo,martin.odhiambo343@example.com,+254773075585,Individual,Bungoma,Western,2024-02-21
+C0344,Mary Abdalla,mary.abdalla344@example.com,+254777980415,Individual,Nairobi,Central,2023-06-21
+C0345,Dennis Cheruiyot,dennis.cheruiyot345@example.com,+254781918340,Individual,Kisii,Western,2024-05-09
+C0346,Sharon Koech,sharon.koech346@example.com,+254789984778,Corporate,Kisii,Western,2024-01-12
+C0347,Rose Odhiambo,rose.odhiambo347@example.com,+254792480275,Individual,Nairobi,Central,2023-01-07
+C0348,Hassan Muriuki,hassan.muriuki348@example.com,+254793411711,Individual,Mombasa,Coast,2023-01-09
+C0349,Joy Musyoka,joy.musyoka349@example.com,+254772020560,Individual,Kiambu,Central,2024-10-07
+C0350,Peter Otieno,peter.otieno350@example.com,+254717320059,Individual,Nyeri,Central,2023-02-01
+C0351,Abdi Otieno,abdi.otieno351@example.com,+254732834547,Individual,Kakamega,Western,2024-03-28
+C0352,Rose Chebet,rose.chebet352@example.com,+254776090101,Individual,Uasin Gishu,Rift Valley,2023-12-05
+C0353,Ivy Wanjala,ivy.wanjala353@example.com,+254735909573,Individual,Meru,Eastern,2023-06-23
+C0354,Hassan Maina,hassan.maina354@example.com,+254748479776,Individual,Nairobi,Central,2023-09-30
+C0355,Joseph Abdalla,joseph.abdalla355@example.com,+254763409043,Individual,Meru,Eastern,2025-04-16
+C0356,Victor Njoroge,victor.njoroge356@example.com,+254768839998,Individual,Kiambu,Central,2024-12-01
+C0357,Cynthia Chebet,cynthia.chebet357@example.com,+254756946114,SME,Uasin Gishu,Rift Valley,2024-11-20
+C0358,Peter Akinyi,peter.akinyi358@example.com,+254774926473,Individual,Kakamega,Western,2023-11-15
+C0359,Joy Maina,joy.maina359@example.com,+254740315399,Corporate,Kakamega,Western,2023-08-12
+C0360,Ivy Ouma,ivy.ouma360@example.com,+254738694410,SME,Nyeri,Central,2024-05-12
+C0361,Samuel Mutua,samuel.mutua361@example.com,+254731517104,SME,Nairobi,Central,2023-10-21
+C0362,Samuel Omondi,samuel.omondi362@example.com,+254758697800,SME,Nairobi,Central,2023-05-16
+C0363,Dennis Moraa,dennis.moraa363@example.com,+254763014847,SME,Kakamega,Western,2025-02-18
+C0364,Beatrice Kariuki,beatrice.kariuki364@example.com,+254735033671,Corporate,Machakos,Eastern,2023-12-31
+C0365,Samuel Chebet,samuel.chebet365@example.com,+254763798820,Individual,Nyeri,Central,2025-03-05
+C0366,Naomi Ouma,naomi.ouma366@example.com,+254761491588,Individual,Bungoma,Western,2024-02-29
+C0367,Alice Ouma,alice.ouma367@example.com,+254793454896,SME,Nairobi,Central,2024-01-17
+C0368,Joy Omondi,joy.omondi368@example.com,+254722493249,SME,Mombasa,Coast,2024-01-21
+C0369,Dennis Musyoka,dennis.musyoka369@example.com,+254787345873,Individual,Mombasa,Coast,2024-09-03
+C0370,James Njoroge,james.njoroge370@example.com,+254743432229,Individual,Kakamega,Western,2024-09-21
+C0371,Ivy Moraa,ivy.moraa371@example.com,+254798737570,SME,Mombasa,Coast,2024-11-16
+C0372,Kevin Kamau,kevin.kamau372@example.com,+254767833125,Individual,Nairobi,Central,2023-07-07
+C0373,Beatrice Odhiambo,beatrice.odhiambo373@example.com,+254744278871,Individual,Bungoma,Western,2023-04-19
+C0374,Lilian Chebet,lilian.chebet374@example.com,+254715331025,Corporate,Uasin Gishu,Rift Valley,2024-01-30
+C0375,George Njoroge,george.njoroge375@example.com,+254755727672,SME,Kisumu,Western,2024-03-16
+C0376,Abdi Wekesa,abdi.wekesa376@example.com,+254782280663,Individual,Kiambu,Central,2024-07-25
+C0377,Ruth Munyasi,ruth.munyasi377@example.com,+254722712107,Individual,Nakuru,Rift Valley,2023-08-16
+C0378,Caroline Nyambura,caroline.nyambura378@example.com,+254760702008,Individual,Kisii,Western,2023-08-01
+C0379,Lilian Kimani,lilian.kimani379@example.com,+254780088359,Corporate,Nakuru,Rift Valley,2023-06-29
+C0380,Alice Kilonzo,alice.kilonzo380@example.com,+254734802123,SME,Bungoma,Western,2025-01-14
+C0381,Victor Kilonzo,victor.kilonzo381@example.com,+254750980719,SME,Meru,Eastern,2023-02-18
+C0382,Ruth Koech,ruth.koech382@example.com,+254744791130,Individual,Uasin Gishu,Rift Valley,2023-10-13
+C0383,Achieng Omondi,achieng.omondi383@example.com,+254768294359,Individual,Nairobi,Central,2023-04-20
+C0384,Michael Onyango,michael.onyango384@example.com,+254745762367,Corporate,Meru,Eastern,2024-06-12
+C0385,Dennis Kilonzo,dennis.kilonzo385@example.com,+254771309828,Corporate,Uasin Gishu,Rift Valley,2024-12-08
+C0386,Achieng Kamau,achieng.kamau386@example.com,+254738708811,Corporate,Mombasa,Coast,2024-03-05
+C0387,Esther Munyasi,esther.munyasi387@example.com,+254774501245,Individual,Uasin Gishu,Rift Valley,2025-01-09
+C0388,George Mwangi,george.mwangi388@example.com,+254757126739,SME,Kakamega,Western,2024-01-21
+C0389,Ruth Musyoka,ruth.musyoka389@example.com,+254767022593,Corporate,Machakos,Eastern,2023-04-10
+C0390,Michael Omondi,michael.omondi390@example.com,+254756522865,Corporate,Uasin Gishu,Rift Valley,2023-02-13
+C0391,Yvonne Mwangi,yvonne.mwangi391@example.com,+254764144027,SME,Kiambu,Central,2024-04-13
+C0392,Ivy Otieno,ivy.otieno392@example.com,+254731144767,SME,Nyeri,Central,2023-12-06
+C0393,Mary Kariuki,mary.kariuki393@example.com,+254774850878,Individual,Kiambu,Central,2024-11-29
+C0394,Grace Kimani,grace.kimani394@example.com,+254776935017,Individual,Kisii,Western,2023-11-09
+C0395,Mary Cheruiyot,mary.cheruiyot395@example.com,+254795741975,Individual,Meru,Eastern,2024-06-16
+C0396,Mary Musyoka,mary.musyoka396@example.com,+254710356953,Individual,Kiambu,Central,2025-03-09
+C0397,Faith Mwangi,faith.mwangi397@example.com,+254725859737,Corporate,Mombasa,Coast,2023-11-30
+C0398,Anne Kariuki,anne.kariuki398@example.com,+254788748192,Individual,Bungoma,Western,2025-01-23
+C0399,Lilian Muthoni,lilian.muthoni399@example.com,+254793661244,Individual,Bungoma,Western,2025-03-30
+C0400,Achieng Wekesa,achieng.wekesa400@example.com,+254734352348,SME,Nairobi,Central,2024-07-21
+C0401,Caroline Maina,caroline.maina401@example.com,+254783625912,SME,Uasin Gishu,Rift Valley,2024-12-31
+C0402,Naomi Kimani,naomi.kimani402@example.com,+254724577914,SME,Machakos,Eastern,2024-02-18
+C0403,Cynthia Wanjala,cynthia.wanjala403@example.com,+254785058682,Individual,Meru,Eastern,2024-02-27
+C0404,Wanjiku Onyango,wanjiku.onyango404@example.com,+254718731159,Individual,Nakuru,Rift Valley,2025-04-22
+C0405,Mary Koech,mary.koech405@example.com,+254733570746,Individual,Kisii,Western,2025-05-15
+C0406,Kevin Ouma,kevin.ouma406@example.com,+254742666054,Individual,Nairobi,Central,2024-12-27
+C0407,Lilian Muthoni,lilian.muthoni407@example.com,+254772790132,Individual,Uasin Gishu,Rift Valley,2023-11-11
+C0408,Lilian Maina,lilian.maina408@example.com,+254742223411,Individual,Nakuru,Rift Valley,2025-01-22
+C0409,Alice Muriuki,alice.muriuki409@example.com,+254767257555,Individual,Mombasa,Coast,2024-11-21
+C0410,Anne Muriuki,anne.muriuki410@example.com,+254750825804,Individual,Nairobi,Central,2024-03-08
+C0411,Victor Kamau,victor.kamau411@example.com,+254783811408,Individual,Uasin Gishu,Rift Valley,2025-03-13
+C0412,John Koech,john.koech412@example.com,+254773835047,SME,Kisii,Western,2025-02-16
+C0413,Cynthia Musyoka,cynthia.musyoka413@example.com,+254728882837,SME,Nairobi,Central,2024-07-30
+C0414,Rose Kilonzo,rose.kilonzo414@example.com,+254752511591,SME,Bungoma,Western,2023-07-23
+C0415,Martin Muthoni,martin.muthoni415@example.com,+254739687641,Corporate,Kiambu,Central,2024-12-29
+C0416,Hassan Njoroge,hassan.njoroge416@example.com,+254729136152,Individual,Mombasa,Coast,2023-11-18
+C0417,Rose Cheruiyot,rose.cheruiyot417@example.com,+254758947304,Individual,Kiambu,Central,2024-10-29
+C0418,Faith Cheruiyot,faith.cheruiyot418@example.com,+254787525126,SME,Uasin Gishu,Rift Valley,2024-04-25
+C0419,Ruth Maina,ruth.maina419@example.com,+254747018337,Individual,Meru,Eastern,2023-10-28
+C0420,Brian Muriuki,brian.muriuki420@example.com,+254725737870,Individual,Meru,Eastern,2024-08-25
+C0421,Mercy Mutua,mercy.mutua421@example.com,+254736391487,Individual,Nairobi,Central,2025-01-09
+C0422,Hassan Otieno,hassan.otieno422@example.com,+254726312831,Corporate,Bungoma,Western,2024-10-07
+C0423,Grace Wekesa,grace.wekesa423@example.com,+254752459256,SME,Nairobi,Central,2024-08-05
+C0424,David Kariuki,david.kariuki424@example.com,+254740402410,Individual,Kakamega,Western,2023-08-23
+C0425,Victor Abdalla,victor.abdalla425@example.com,+254759967678,Individual,Nairobi,Central,2024-04-11
+C0426,Mary Akinyi,mary.akinyi426@example.com,+254797874371,SME,Uasin Gishu,Rift Valley,2024-02-20
+C0427,Frank Muthoni,frank.muthoni427@example.com,+254719570374,SME,Bungoma,Western,2025-05-09
+C0428,Grace Mwangi,grace.mwangi428@example.com,+254793202752,Individual,Bungoma,Western,2023-01-26
+C0429,Ivy Musyoka,ivy.musyoka429@example.com,+254777431470,Individual,Meru,Eastern,2025-03-02
+C0430,Victor Kamau,victor.kamau430@example.com,+254751093996,SME,Bungoma,Western,2024-06-19
+C0431,Dennis Nyambura,dennis.nyambura431@example.com,+254730584727,Corporate,Kisii,Western,2025-04-18
+C0432,James Wanjala,james.wanjala432@example.com,+254788010220,Corporate,Nakuru,Rift Valley,2025-01-14
+C0433,Abdi Mbugua,abdi.mbugua433@example.com,+254782155249,SME,Nyeri,Central,2024-01-13
+C0434,Rose Muli,rose.muli434@example.com,+254773833502,Individual,Uasin Gishu,Rift Valley,2024-08-02
+C0435,Lilian Muli,lilian.muli435@example.com,+254724514492,Individual,Machakos,Eastern,2023-06-30
+C0436,Alice Onyango,alice.onyango436@example.com,+254739117444,Corporate,Meru,Eastern,2023-09-24
+C0437,Michael Mutua,michael.mutua437@example.com,+254743079456,SME,Kisumu,Western,2024-01-19
+C0438,Cynthia Abdalla,cynthia.abdalla438@example.com,+254765539814,SME,Nakuru,Rift Valley,2025-06-16
+C0439,John Otieno,john.otieno439@example.com,+254711806366,Individual,Nyeri,Central,2024-04-17
+C0440,Samuel Musyoka,samuel.musyoka440@example.com,+254764295127,SME,Bungoma,Western,2023-11-01
+C0441,John Muli,john.muli441@example.com,+254779702566,SME,Bungoma,Western,2024-02-28
+C0442,George Maina,george.maina442@example.com,+254795931566,Individual,Kisii,Western,2023-08-13
+C0443,Nancy Nyambura,nancy.nyambura443@example.com,+254790889011,SME,Nairobi,Central,2024-08-31
+C0444,Rose Kimani,rose.kimani444@example.com,+254763491610,Individual,Nairobi,Central,2025-05-18
+C0445,Martin Cheruiyot,martin.cheruiyot445@example.com,+254764239886,SME,Kisumu,Western,2025-03-31
+C0446,Joy Muthoni,joy.muthoni446@example.com,+254792204156,Individual,Kisii,Western,2023-01-13
+C0447,James Kiptoo,james.kiptoo447@example.com,+254766224776,SME,Kisii,Western,2024-07-17
+C0448,Yvonne Kariuki,yvonne.kariuki448@example.com,+254793373482,Individual,Nyeri,Central,2024-06-25
+C0449,Dennis Mbugua,dennis.mbugua449@example.com,+254710256011,SME,Nakuru,Rift Valley,2024-05-03
+C0450,Frank Mutua,frank.mutua450@example.com,+254753628643,Corporate,Meru,Eastern,2025-04-04
+C0451,Michael Mutua,michael.mutua451@example.com,+254756037523,Individual,Machakos,Eastern,2023-10-15
+C0452,Nancy Muli,nancy.muli452@example.com,+254714361063,Individual,Meru,Eastern,2024-07-08
+C0453,Yvonne Odhiambo,yvonne.odhiambo453@example.com,+254792384659,Corporate,Meru,Eastern,2024-11-03
+C0454,Alice Onyango,alice.onyango454@example.com,+254723888233,Individual,Bungoma,Western,2023-07-07
+C0455,Naomi Wanjala,naomi.wanjala455@example.com,+254755953363,SME,Nakuru,Rift Valley,2024-10-10
+C0456,Faith Otieno,faith.otieno456@example.com,+254726176451,Individual,Uasin Gishu,Rift Valley,2025-03-10
+C0457,George Kiptoo,george.kiptoo457@example.com,+254741978983,Corporate,Kisumu,Western,2024-01-03
+C0458,Peter Njoroge,peter.njoroge458@example.com,+254713744698,SME,Kisumu,Western,2024-06-24
+C0459,Victor Akinyi,victor.akinyi459@example.com,+254758291090,SME,Kakamega,Western,2025-03-30
+C0460,Ivy Mbugua,ivy.mbugua460@example.com,+254723880402,Individual,Mombasa,Coast,2025-01-17
+C0461,Lucy Kariuki,lucy.kariuki461@example.com,+254710778039,Individual,Kisumu,Western,2023-05-10
+C0462,Abdi Kiptoo,abdi.kiptoo462@example.com,+254711069358,Individual,Nakuru,Rift Valley,2024-07-04
+C0463,John Moraa,john.moraa463@example.com,+254720518598,Individual,Machakos,Eastern,2023-01-26
+C0464,Victor Onyango,victor.onyango464@example.com,+254740560069,Individual,Nyeri,Central,2024-07-11
+C0465,Dennis Wekesa,dennis.wekesa465@example.com,+254742114363,SME,Bungoma,Western,2023-06-16
+C0466,Martin Kilonzo,martin.kilonzo466@example.com,+254710462152,Individual,Kiambu,Central,2024-02-21
+C0467,Victor Nyambura,victor.nyambura467@example.com,+254742193899,Individual,Mombasa,Coast,2023-02-07
+C0468,Dennis Odhiambo,dennis.odhiambo468@example.com,+254738689571,SME,Mombasa,Coast,2025-02-22
+C0469,Frank Njoroge,frank.njoroge469@example.com,+254721720756,Individual,Kisii,Western,2023-02-10
+C0470,Mercy Chebet,mercy.chebet470@example.com,+254782044916,SME,Bungoma,Western,2024-09-11
+C0471,Ivy Mutua,ivy.mutua471@example.com,+254718363992,SME,Kisii,Western,2024-06-03
+C0472,Yvonne Kamau,yvonne.kamau472@example.com,+254784802590,Individual,Kiambu,Central,2025-03-31
+C0473,George Koech,george.koech473@example.com,+254758639459,Individual,Kiambu,Central,2024-01-17
+C0474,Mercy Chebet,mercy.chebet474@example.com,+254754047974,Individual,Kiambu,Central,2025-01-30
+C0475,Faith Nyambura,faith.nyambura475@example.com,+254765850093,SME,Machakos,Eastern,2025-02-19
+C0476,Paul Muriuki,paul.muriuki476@example.com,+254716258201,Individual,Nakuru,Rift Valley,2023-08-09
+C0477,David Ouma,david.ouma477@example.com,+254777280324,SME,Kakamega,Western,2025-01-23
+C0478,Achieng Kilonzo,achieng.kilonzo478@example.com,+254794904422,Individual,Kisii,Western,2024-05-05
+C0479,Samuel Njoroge,samuel.njoroge479@example.com,+254712778827,SME,Nairobi,Central,2023-05-19
+C0480,Cynthia Moraa,cynthia.moraa480@example.com,+254786427256,Individual,Kakamega,Western,2023-04-15
+C0481,Joy Mbugua,joy.mbugua481@example.com,+254780458495,Individual,Mombasa,Coast,2023-11-17
+C0482,Kevin Kiptoo,kevin.kiptoo482@example.com,+254796663543,Individual,Kakamega,Western,2024-05-29
+C0483,Kevin Munyasi,kevin.munyasi483@example.com,+254789828885,Individual,Kisii,Western,2023-07-27
+C0484,Anne Kilonzo,anne.kilonzo484@example.com,+254755497431,Individual,Nairobi,Central,2024-04-16
+C0485,Michael Omondi,michael.omondi485@example.com,+254794014832,Corporate,Kisii,Western,2025-03-04
+C0486,Joseph Mwangi,joseph.mwangi486@example.com,+254723459119,Individual,Bungoma,Western,2023-01-18
+C0487,Wanjiku Mutua,wanjiku.mutua487@example.com,+254785490713,Individual,Mombasa,Coast,2025-05-30
+C0488,Achieng Muriuki,achieng.muriuki488@example.com,+254767639263,Individual,Nakuru,Rift Valley,2023-11-18
+C0489,Grace Abdalla,grace.abdalla489@example.com,+254731751926,Individual,Kakamega,Western,2023-05-08
+C0490,Beatrice Odhiambo,beatrice.odhiambo490@example.com,+254787865225,SME,Machakos,Eastern,2024-10-13
+C0491,Samuel Maina,samuel.maina491@example.com,+254757187115,Individual,Meru,Eastern,2024-08-20
+C0492,Hassan Abdalla,hassan.abdalla492@example.com,+254777403198,SME,Meru,Eastern,2023-02-26
+C0493,Faith Akinyi,faith.akinyi493@example.com,+254788852497,Individual,Machakos,Eastern,2024-06-07
+C0494,Esther Muthoni,esther.muthoni494@example.com,+254763810293,Individual,Nairobi,Central,2025-01-05
+C0495,Joseph Mutua,joseph.mutua495@example.com,+254780913193,Individual,Meru,Eastern,2025-01-13
+C0496,Anne Wafula,anne.wafula496@example.com,+254718080937,Individual,Kisii,Western,2023-03-24
+C0497,Cynthia Koech,cynthia.koech497@example.com,+254734611519,Individual,Nyeri,Central,2023-10-03
+C0498,Sharon Koech,sharon.koech498@example.com,+254723136764,Corporate,Machakos,Eastern,2023-03-08
+C0499,Kevin Akinyi,kevin.akinyi499@example.com,+254794800011,Individual,Kakamega,Western,2023-01-14
+C0500,Caroline Wafula,caroline.wafula500@example.com,+254751860607,Individual,Kakamega,Western,2024-10-03

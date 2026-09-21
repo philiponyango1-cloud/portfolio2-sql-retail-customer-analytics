@@ -1,0 +1,32 @@
+Q1 Total Revenue
+Q2 Total Valid Orders
+Q3 Average Order Value
+Q4 Sales by Product Category
+Q5 Sales by Region
+Q6 Sales by Channel
+Q7 Top 10 Customers
+Q8 Top 10 Products
+Q9 Repeat Customers
+Q10 Customer Segment Performance
+Q11 Low-Performing Products
+Q12 Monthly Sales & MoM Growth
+Q13 Salesperson Ranking
+Q14 Running Total of Sales
+Q15 Product Ranking Within Category
+Q16 Customer Revenue Contribution %
+Q17 Pareto / Cumulative Customer Revenue
+Q18 Customer Value Tiers
+Q19 Sales Channel Profitability
+Q20 Order Status Impact
+Q21 Return & Cancellation Rate by Channel
+Q22 Delivery Performance & Customer Satisfaction
+Q23 Payment Method Performance
+Q24 Payment Failure / Non-Paid Analysis
+Q25 Store Performance
+Q26 Year-over-Year Growth
+Q27 Top 3 Products per Category
+Q28 Profitability by Product
+Q29 Profitability by Category
+Q30 RFM Base Analysis
+Q31 RFM Customer Segmentation
+Q32 RFM Segment Summary
