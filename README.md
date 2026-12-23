@@ -1,258 +1,86 @@
-# Portfolio 2 — Retail Sales & Customer Analytics | SQL
+Portfolio 2 — Retail Sales & Customer Analytics | SQL
 
-## SQL-Based Business Intelligence, Customer Segmentation & Profitability Analysis
 
-This project is an end-to-end SQL analytics portfolio demonstrating relational database design, data preparation, business KPI analysis, customer segmentation, profitability analysis, payment performance, operational analysis, and advanced customer analytics.
+SQL-Based Business Intelligence, Customer Segmentation & Profitability Analysis
 
-The project transforms transactional retail data into actionable business intelligence using SQL and PostgreSQL/pgAdmin.
+This project demonstrates end-to-end SQL analytics using PostgreSQL and pgAdmin, covering relational database design, business KPI tracking, customer segmentation, profitability, payment performance, and retail operations.
 
----
+Project Objectives
 
-## Project Objectives
+• Identify top revenue-generating customers and high-value buyer segments.
+• Pinpoint the most profitable categories, products, and retail stores.
+• Track sales trends, payment method performance, and failed transactions.
+• Evaluate how returns, cancellations, and delivery speed affect customer satisfaction.
+• Segment customers via RFM scoring to guide retention campaigns.
 
-The analysis was designed to answer key business questions including:
+Tools & Technologies
 
-- Which customers generate the most value?
-- Which customer segments contribute most to revenue?
-- Which products and categories are most profitable?
-- Which products perform best within each category?
-- How do stores compare in sales performance?
-- How has business performance changed over time?
-- Which payment methods perform best?
-- Where are payment failures occurring?
-- How do returns and cancellations affect business performance?
-- How does delivery performance relate to customer satisfaction?
-- Which customers show signs of declining engagement?
-- How can RFM analysis support customer retention strategies?
+• PostgreSQL & pgAdmin
+• SQL
+• Microsoft Excel & CSV datasets
+• Git & GitHub
 
----
+Database Structure
 
-## Tools & Technologies
+The relational schema connects seven core tables:
+• Customers, Products, Orders, Order Items, Payments, Stores, and Sales Staff.
 
-- PostgreSQL
-- pgAdmin
-- SQL
-- Microsoft Excel
-- CSV datasets
-- Git
-- GitHub
+SQL Skills Demonstrated
 
----
+• Filtering & Aggregation (SELECT, WHERE, GROUP BY, ORDER BY, CASE)
+• Multi-table Joins (INNER JOIN, LEFT JOIN)
+• Advanced Querying (CTEs, subqueries, window functions, ranking, date functions)
+• Business Modeling (revenue, profit margins, KPI metrics, RFM scoring)
 
-## Database Structure
+Analysis Areas & SQL Outputs
 
-The relational retail database includes core business entities such as:
 
-- Customers
-- Products
-- Orders
-- Order Items
-- Payments
-- Stores
-- Sales Staff
+1. Retail Sales & Customer Analytics
 
-The database structure supports customer, transaction, product, payment, store, and operational analysis.
+Evaluates order patterns, basket sizes, and customer-level purchasing behavior across stores and time periods.
 
----
+2. RFM Customer Segmentation
 
-## SQL Skills Demonstrated
+Scores customers on Recency, Frequency, and Monetary Value to separate loyal champions from at-risk buyers.
+• View 01: RFM Segment Summary →
+• View 02: RFM Customer Segmentation →
 
-This project demonstrates practical use of:
+3. Profitability Analysis
 
-- SELECT statements
-- WHERE filtering
-- GROUP BY
-- ORDER BY
-- Aggregate functions
-- CASE expressions
-- INNER JOIN and LEFT JOIN
-- Common Table Expressions (CTEs)
-- Subqueries
-- Window functions
-- Date-based analysis
-- Customer-level aggregation
-- Revenue calculations
-- Profitability calculations
-- Ranking
-- RFM segmentation
-- Business KPI development
+Measures net margins and profit contribution across categories and individual products.
+• View 03: Profitability by Category →
+• View 04: Profitability by Product →
 
----
+4. Payment Performance
 
-## Analysis Areas
+Compares transaction volume across payment channels and diagnoses payment failure rates.
+• View 05: Payment Method Performance →
+• View 06: Payment Failure Analysis →
 
-### 1. Retail Sales Analysis
+5. Returns, Cancellations & Order Status
 
-SQL queries were used to evaluate transactional sales performance and identify patterns across customers, products, stores, and time periods.
+Quantifies revenue leakage from canceled or returned orders across sales channels.
+• View 07: Order Status Impact →
+• View 08: Returns and Cancellations by Channel →
 
-### 2. Customer Analytics
+6. Delivery & Customer Satisfaction
 
-Customer-level analysis identifies valuable customers and differences in purchasing behaviour.
+Evaluates how shipping timelines impact customer rating scores.
+• View 09: Delivery and Customer Satisfaction →
 
-### 3. RFM Customer Segmentation
+7. Product Performance
 
-Customers were evaluated using:
+Uses SQL window functions to rank the top three revenue-driving items within every category.
+• View 10: Top 3 Products per Category →
 
-- **Recency** — how recently a customer purchased
-- **Frequency** — how often the customer purchased
-- **Monetary Value** — how much value the customer generated
+8. Growth Analysis
 
-RFM segmentation provides a structured approach for identifying high-value customers, loyal customers, developing customers, and customers requiring retention attention.
+Tracks year-over-year revenue and order expansion across periods.
+• View 11: Year-over-Year Growth →
 
-![RFM Segment Summary](screenshots/02_rfm_segment_summary.png)
+9. Store Performance
 
-![RFM Customer Segmentation](screenshots/04_rfm_customer_segmentation.png)
+Benchmarks commercial output across physical retail locations.
+• View 12: Store Performance →
 
----
-
-## Profitability Analysis
-
-Profitability was analysed at both category and product level to identify the strongest contributors to business performance.
-
-![Profitability by Category](screenshots/05_profitability_by_category.png)
-
-![Profitability by Product](screenshots/06_profitability_by_product.png)
-
----
-
-## Payment Performance
-
-Payment analysis evaluates the contribution and performance of different payment methods and investigates unsuccessful transactions.
-
-![Payment Method Performance](screenshots/07_payment_method_performance.png)
-
-![Payment Failure Analysis](screenshots/08_payment_failure_analysis.png)
-
----
-
-## Returns, Cancellations & Order Status
-
-Operational SQL analysis was used to investigate order outcomes and the business impact of returns and cancellations.
-
-![Order Status Impact](screenshots/09_order_status_impact.png)
-
-![Returns and Cancellations by Channel](screenshots/10_return_cancellation_by_channel.png)
-
----
-
-## Delivery & Customer Satisfaction
-
-Delivery performance was compared with customer satisfaction indicators to support operational decision-making.
-
-![Delivery and Customer Satisfaction](screenshots/11_delivery_customer_satisfaction.png)
-
----
-
-## Product Performance
-
-Products were ranked within their respective categories to identify leading products.
-
-![Top 3 Products per Category](screenshots/12_top3_products_per_category.png)
-
----
-
-## Growth Analysis
-
-Year-over-year analysis was used to evaluate changes in business performance over time.
-
-![Year-over-Year Growth](screenshots/13_year_over_year_growth.png)
-
----
-
-## Store Performance
-
-Store-level analysis compares performance across retail locations and helps identify differences in commercial performance.
-
-![Store Performance](screenshots/14_store_performance.png)
-
----
-
-## Repository Structure
-
-```text
-Portfolio2_SQL_Retail_Customer_Analytics/
-│
-├── data/
-│   ├── customers.csv
-│   ├── order_items.csv
-│   ├── orders.csv
-│   ├── payments.csv
-│   ├── products.csv
-│   ├── retail_portfolio_master.xlsx
-│   ├── sales_staff.csv
-│   └── stores.csv
-│
-├── docs/
-│   ├── Data_Dictionary.pdf
-│   ├── Key_Results.txt
-│   ├── Screenshot_Index.txt
-│   └── SQL_Query_Index.txt
-│
-├── screenshots/
-│   ├── 01_tables_created_pgadmin.png
-│   ├── 02_rfm_segment_summary.png
-│   ├── 03_rfm_base_analysis.png
-│   ├── 04_rfm_customer_segmentation.png
-│   ├── 05_profitability_by_category.png
-│   ├── 06_profitability_by_product.png
-│   ├── 07_payment_method_performance.png
-│   ├── 08_payment_failure_analysis.png
-│   ├── 09_order_status_impact.png
-│   ├── 10_return_cancellation_by_channel.png
-│   ├── 11_delivery_customer_satisfaction.png
-│   ├── 12_top3_products_per_category.png
-│   ├── 13_year_over_year_growth.png
-│   └── 14_store_performance.png
-│
-├── sql/
-│   ├── 01_retail_database_schema.sql
-│   ├── 02_load_csv_guide.sql
-│   └── retail_portfolio_analysis.sql
-│
-├── README.pdf
-└── README.md
-```
-
----
-
-## Supporting Documentation
-
-The repository includes additional professional documentation:
-
-- **Data Dictionary** — definitions and structure of the analytical data
-- **SQL Query Index** — guide to the SQL analyses
-- **Screenshot Index** — guide to the analytical outputs
-- **Key Results** — summary of major analytical findings
-- **README PDF** — portable project documentation
-
----
-
-## Business Applications
-
-The SQL analysis demonstrates how transactional retail data can support:
-
-- Sales performance monitoring
-- Customer segmentation
-- Customer retention strategies
-- Product portfolio management
-- Profitability management
-- Payment performance monitoring
-- Store performance assessment
-- Return and cancellation analysis
-- Operational improvement
-- Management decision-making
-
----
-
-## Portfolio Focus
-
-This project demonstrates the ability to move beyond basic SQL querying and use relational data to answer practical business questions.
-
-It combines database development, SQL analysis, customer analytics, profitability assessment, RFM segmentation, operational analysis, and business interpretation in a reproducible portfolio project.
-
----
-
-## Author
-
-**Dr. Philip O. Onyango, PhD**  
-Data Analyst | Researcher | Scientific Data Analyst
+Repository Structure
